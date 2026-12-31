@@ -96,6 +96,8 @@ header.scrolled{background:rgba(11,10,31,.72);backdrop-filter:blur(14px);border-
 .links a:hover{color:var(--text)}
 .links .btn{padding:10px 18px;font-size:14px;color:var(--ink)}
 .menu-btn{display:none;background:none;border:0;color:var(--text);width:44px;height:44px;cursor:pointer}
+@media (min-width:721px) and (max-width:960px){header .nav{gap:12px}.links{gap:calc(9px + (100vw - 721px)*.06)}.links a{font-size:13px}.links a[hreflang]{white-space:nowrap}.links .btn{flex:0 0 104px;justify-content:center;padding:8px 10px;font-size:13px;line-height:1.25;text-align:center}}
+@media (min-width:721px) and (max-width:860px){header .brand{gap:6px;font-size:20px}header .brand small{letter-spacing:.06em}}
 
 /* hero */
 .hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:120px 0 80px;position:relative}
@@ -206,6 +208,7 @@ header.scrolled{background:rgba(11,10,31,.72);backdrop-filter:blur(14px);border-
 .blueprint{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:28px 28px;mask-image:radial-gradient(70% 70% at 50% 50%,#000,transparent);-webkit-mask-image:radial-gradient(70% 70% at 50% 50%,#000,transparent);animation:pan 20s linear infinite}
 @keyframes pan{to{background-position:28px 28px}}
 .proj-logo{position:relative;z-index:1;max-width:70%}
+@media(max-width:520px),(min-width:721px) and (max-width:960px){.proj-logo{max-width:56%}}
 .proj-logo img{max-height:230px;width:auto;height:auto;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5));transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
 .proj:hover .proj-logo img{transform:rotate(-3deg) scale(1.06)}
 .ph-mark{font-family:var(--serif);font-weight:800;font-size:clamp(30px,4vw,48px);line-height:1;color:#EAF6FF;letter-spacing:-.02em;text-shadow:0 0 30px color-mix(in srgb, var(--c) 80%, transparent);display:inline-block;padding:18px 26px;border:2px dashed color-mix(in srgb, var(--c) 70%, transparent);border-radius:20px;transform:rotate(-2deg)}
