@@ -202,6 +202,7 @@ header.scrolled{background:rgba(11,10,31,.72);backdrop-filter:blur(14px);border-
 .blueprint{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:28px 28px;mask-image:radial-gradient(70% 70% at 50% 50%,#000,transparent);-webkit-mask-image:radial-gradient(70% 70% at 50% 50%,#000,transparent);animation:pan 20s linear infinite}
 @keyframes pan{to{background-position:28px 28px}}
 .proj-logo{position:relative;z-index:1;max-width:70%}
+@media(max-width:520px),(min-width:721px) and (max-width:960px){.proj-logo{max-width:56%}}
 .proj-logo img{max-height:230px;width:auto;height:auto;filter:drop-shadow(0 16px 30px rgba(0,0,0,.5));transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
 .proj:hover .proj-logo img{transform:rotate(-3deg) scale(1.06)}
 .ph-mark{font-family:var(--serif);font-weight:800;font-size:clamp(30px,4vw,48px);line-height:1;color:#EAF6FF;letter-spacing:-.02em;text-shadow:0 0 30px color-mix(in srgb, var(--c) 80%, transparent);display:inline-block;padding:18px 26px;border:2px dashed color-mix(in srgb, var(--c) 70%, transparent);border-radius:20px;transform:rotate(-2deg)}
